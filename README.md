@@ -2,7 +2,7 @@
 
 This repository contains the code and data for an ACE-Step genre study.
 
-Files: 2 Google Colab notebooks, a Google spreadsheet with data from human evaluations and computational analysis
+Files: 2 Google Colab notebooks, two CSVs with data from human evaluations and computational analysis
 
 Dataset: 199 generated tracks, 44 human-rated.
 
